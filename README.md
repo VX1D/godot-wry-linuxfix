@@ -1,3 +1,9 @@
+> **Linux (webkit2gtk 2.46+):** Build `webkit_preinit.c` and launch Godot with:
+> ```bash
+> gcc -shared -fPIC -o webkit_preinit.so webkit_preinit.c $(pkg-config --cflags --libs webkit2gtk-4.1)
+> GDK_BACKEND=x11 LD_PRELOAD=/path/to/webkit_preinit.so godot --path /path/to/your/project
+> ```
+
 <a href="https://godotengine.org/asset-library/asset/3426">
   <img src="assets/splash.png" />
 </a>
